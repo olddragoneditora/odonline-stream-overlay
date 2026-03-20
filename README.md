@@ -16,7 +16,7 @@ Uma vez que garantir que funciona, você pode realizar alterações no arquivo H
 
 Por padrão, o arquivo atualiza as informações da API a cada 30 segundos, portanto uma alteração na ficha do personagem pode demorar até 30 segundos para aparecer na transmissão. Recomendamos deixar este valor como está ou deixar, no mínimo, em 15 segundos, já que diminuir demais irá fazer com que várias requisições sejam enviadas ao servidor, que pode pensar que é um ataque e cortar o acesso do seu IP por um tempo por questões de segurança e auto-preservação.
 
-Para outros elementos, veja a documentação sobre personagens de nossa API aberta: [Obter personagem específico](https://github.com/burobrasil/olddragon-api/blob/main/capitulos/personagens.md#obter-personagem-espec%C3%ADfico)
+Para outros elementos, veja a documentação sobre personagens de nossa API aberta: [Obter personagem específico](https://github.com/olddragoneditora/olddragon-api/blob/main/capitulos/personagens.md#obter-personagem-espec%C3%ADfico)
 
 ## Colaborações
 
