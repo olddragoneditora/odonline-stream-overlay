@@ -31,7 +31,7 @@
 
             for (let key of Object.keys(char)) {
               const el = document.querySelector(`.${key}`);
-              if (el) el.innerHTML = char[key];
+              if (el) el.textContent = char[key];
             }
           }
         } catch (error) {
